@@ -1,7 +1,7 @@
 {
   "description": "Jogo de ligacao simulada contra a falsa central que ja sabe nome, CPF e conta: seis cenas ramificadas, decisao sob pressao, placar por sinal reconhecido e a regra de ouro de desligar e ligar por conta propria no numero do cartao. Local, sem pedir dado real.",
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/core": "^10.2.0",
     "@stryker-mutator/vitest-runner": "^10.1.1",
     "@vitest/coverage-v8": "^5.1.2",
     "axe-core": "^4.14.1",
