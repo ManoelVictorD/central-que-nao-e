@@ -1,0 +1,55 @@
+{
+  "background_color": "#fffaf0",
+  "description": "Jogo de ligacao simulada contra a falsa central que ja sabe nome, CPF e conta: seis cenas ramificadas, decisao sob pressao, placar por sinal reconhecido e a regra de ouro de desligar e ligar por conta propria no numero do cartao. Local, sem pedir dado real.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "pt-BR",
+  "name": "Central Que Nao E",
+  "orientation": "portrait",
+  "scope": "./",
+  "screenshots": [
+    {
+      "form_factor": "wide",
+      "label": "Tela principal no computador",
+      "sizes": "1440x900",
+      "src": "screenshots/resultado-desktop.png",
+      "type": "image/png"
+    },
+    {
+      "form_factor": "narrow",
+      "label": "Tela principal no celular",
+      "sizes": "390x844",
+      "src": "screenshots/resultado-mobile.png",
+      "type": "image/png"
+    }
+  ],
+  "short_name": "Central Que Nao E",
+  "shortcuts": [
+    {
+      "name": "Conferir meu prazo",
+      "short_name": "Conferir prazo",
+      "url": "./#conferir"
+    }
+  ],
+  "start_url": "./",
+  "theme_color": "#fdf6ec"
+}

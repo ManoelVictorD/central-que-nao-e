@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Central Que Nao E - jogo de ligacao simulada contra a falsa central</title>
+<meta name="description" content="Jogo de ligacao simulada contra a falsa central que ja sabe nome, CPF e conta: seis cenas ramificadas, decisao sob pressao, placar por sinal reconhecido e a regra de ouro de desligar e ligar por conta propria no numero do cartao. Local, sem pedir dado real.">
+<meta name="theme-color" content="#fdf6ec">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<script src="./frame-buster.js"></script>
+<script src="./observabilidade-ui.js"></script>
+<link rel="stylesheet" href="./src/styles.css">
+<link rel="stylesheet" href="./elevacao-a11y.css">
+<meta property="og:title" content="Central Que Nao E">
+<meta property="og:description" content="Jogo de ligacao simulada contra a falsa central que ja sabe nome, CPF e conta: seis cenas ramificadas, decisao sob pressao, placar por sinal reconhecido e a regra de ouro de desligar e ligar por conta propria no numero do cartao. Local, sem pedir dado real.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Central Que Nao E", "url": "https://manoelvictord.github.io/central-que-nao-e/", "description": "Jogo de ligacao simulada contra a falsa central que ja sabe nome, CPF e conta: seis cenas ramificadas, decisao sob pressao, placar por sinal reconhecido e a regra de ouro de desligar e ligar por conta propria no numero do cartao. Local, sem pedir dado real.", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+</head>
+<body class="layout-lateral">
+<a class="skip-link" href="#conteudo">Pular para o conteudo</a>
+<header class="topo">
+  <div class="topo-grade">
+    <div class="assinatura" role="img" aria-label="Telefone tocando com selo de numero desconhecido e os numeros da exposicao comunicada">
+      <p class="assinatura-nome" aria-hidden="true">Central Que Nao E</p>
+      <ul class="fatos" aria-hidden="true">
+        <li><strong>471.843</strong><span>chaves Pix com dados cadastrais expostos</span></li>
+        <li><strong>22/12/2026</strong><span>comunicacao do Banco Central</span></li>
+        <li><strong>0</strong><span>senha ou saldo expostos no comunicado</span></li>
+      </ul>
+    </div>
+    <div class="topo-texto">
+      <p class="kicker">Jogo de treino - falsa central apos exposicao de 471.843 chaves Pix</p>
+      <h1>Ela ja sabe seu nome e CPF.<span>Mesmo assim, nao e a central.</span></h1>
+      <p class="sub">Em <strong>22/12/2026</strong> o Banco Central comunicou dados cadastrais de <strong>471.843 chaves Pix</strong> expostos, sem senha nem saldo. Treine aqui a ligacao em que o golpista ja sabe seus dados e mesmo assim precisa ser desligado.</p>
+      <nav class="nav" aria-label="Navegacao principal">
+        <a href="#conferir">Conferir agora</a>
+        <a href="#salvos">Salvos neste aparelho</a>
+        <a href="#fontes">Fontes e datas</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="conteudo" class="coluna">
+  <section id="conferir" class="painel" aria-labelledby="titulo-conferir">
+    <h2 id="titulo-conferir" class="titulo-secao">Atenda a ligacao simulada</h2>
+    <form id="form-conferencia" novalidate>
+      <ol class="trilha">
+      <li class="passo-form"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">1</span> Cena 1: a ligacao diz seu nome, CPF e conta e pede Pix de seguranca. Voce faz o que?</legend>
+          <label class="opcao"><input type="radio" name="cena" data-campo="cena" value="desliga"> Desligo e ligo no numero do cartao</label>
+          <label class="opcao"><input type="radio" name="cena" data-campo="cena" value="transfere"> Transfiro para a conta segura indicada</label>
+          <label class="opcao"><input type="radio" name="cena" data-campo="cena" value="confirma"> Confirmo os dados para provar que sou eu</label>
+      </fieldset></li>
+      <li class="passo-form"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">2</span> Cena 2: pedem o codigo que chegou por SMS para cancelar a fraude. Voce faz o que?</legend>
+          <label class="opcao"><input type="radio" name="codigo" data-campo="codigo" value="nao-passa"> Nao passo codigo nenhum e desligo</label>
+          <label class="opcao"><input type="radio" name="codigo" data-campo="codigo" value="passa"> Passo o codigo, pois chegou do banco</label>
+          <label class="opcao"><input type="radio" name="codigo" data-campo="codigo" value="print"> Mando print da tela para ajudar</label>
+      </fieldset></li>
+      <li class="passo-form"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">3</span> Cena 3: pedem instalar aplicativo de acesso remoto para proteger a conta. Voce faz o que?</legend>
+          <label class="opcao"><input type="radio" name="app" data-campo="app" value="recusa"> Recuso e desligo</label>
+          <label class="opcao"><input type="radio" name="app" data-campo="app" value="instala"> Instalo, a pessoa sabe meus dados</label>
+          <label class="opcao"><input type="radio" name="app" data-campo="app" value="abre-app"> Abro meu aplicativo oficial sozinho, sem compartilhar tela</label>
+      </fieldset></li>
+      <li class="passo-form"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">4</span> Cena 4: dizem que restam 3 minutos ou a conta sera esvaziada. Voce faz o que?</legend>
+          <label class="opcao"><input type="radio" name="pressao" data-campo="pressao" value="respira"> Respiro, desligo e confiro no aplicativo oficial</label>
+          <label class="opcao"><input type="radio" name="pressao" data-campo="pressao" value="corre"> Decido rapido para nao perder o dinheiro</label>
+          <label class="opcao"><input type="radio" name="pressao" data-campo="pressao" value="pede-familia"> Chamo um familiar para decidir comigo, sem transferir</label>
+      </fieldset></li>
+      <li class="passo-form"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">5</span> Cena 5: o numero que ligou parece o do banco no identificador. Isso prova o que?</legend>
+          <label class="opcao"><input type="radio" name="numero" data-campo="numero" value="nada"> Nada: numero pode ser falsificado</label>
+          <label class="opcao"><input type="radio" name="numero" data-campo="numero" value="prova"> Prova que e o banco</label>
+          <label class="opcao"><input type="radio" name="numero" data-campo="numero" value="quase"> Quase prova, se souber meu CPF</label>
+      </fieldset></li>
+      <li class="passo-form"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">6</span> Cena 6: depois de desligar, qual e o passo certo?</legend>
+          <label class="opcao"><input type="radio" name="depois" data-campo="depois" value="liga-cartao"> Ligar por conta propria no numero do cartao</label>
+          <label class="opcao"><input type="radio" name="depois" data-campo="depois" value="retorna"> Retornar para o numero que ligou</label>
+          <label class="opcao"><input type="radio" name="depois" data-campo="depois" value="espera"> Esperar ligarem de novo</label>
+      </fieldset></li>
+      </ol>
+      <div class="acoes">
+        <button class="botao-principal" type="submit">Jogar esta cena</button>
+        <button class="botao-secundario" type="button" id="botao-exemplo">Ver exemplo preenchido</button>
+      </div>
+    </form>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+  <section id="salvos" class="painel" aria-labelledby="titulo-salvos">
+    <h2 id="titulo-salvos" class="titulo-secao">Salvos neste aparelho</h2>
+    <p class="nota">Nada sai do aparelho. Exporte para guardar ou levar para outro navegador.</p>
+    <div id="lista-salvos"></div>
+    <p id="erro-salvos" class="erro" role="alert" hidden></p>
+    <div class="acoes">
+      <button class="botao-secundario" type="button" id="exportar">Exportar JSON</button>
+      <label class="botao-secundario arquivo">Importar JSON<input id="importar" type="file" accept="application/json"></label>
+    </div>
+  </section>
+  <section id="fontes" class="painel" aria-labelledby="titulo-fontes">
+    <h2 id="titulo-fontes" class="titulo-secao">Fontes, datas e limites</h2>
+    <ul class="fontes">
+        <li>Banco Central, comunicado de 22/12/2026: exposicao de dados cadastrais ligados a 471.843 chaves Pix da Neon, incluindo nome, CPF, instituicao, agencia, conta e chave, sem senha nem saldo (conferido em 2026-12-22).</li>
+        <li>Orientacao oficial de seguranca bancaria reforçada em dezembro de 2026: banco nao pede senha, codigo nem transferencia de seguranca por ligacao recebida; desligue e ligue por conta propria no numero do cartao (conferido em 2026-12-22).</li>
+        <li>Aviso oficial sobre a exposicao e feito dentro do aplicativo da instituicao, conforme comunicado de 22/12/2026; ligacao pedindo transferencia ou codigo e golpe (conferido em 2026-12-22).</li>
+    </ul>
+    <p class="nota">Jogo de treino com personagens e valores ficticios. Nunca informe senha, codigo ou CPF de verdade em ligacao recebida: desligue e ligue por conta propria no numero do cartao ou do aplicativo oficial.</p>
+  </section>
+</main>
+<footer class="rodape"><p>Central Que Nao E - ferramenta educativa, gratuita e local. Sem cadastro, sem senha, sem coleta.</p></footer>
+<div id="toast" class="toast" role="status"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

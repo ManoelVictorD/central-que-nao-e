@@ -1,0 +1,3 @@
+# Design - Central Que Nao E
+
+Identidade propria: central telefonica antiga em papel de lista, selo vermelho de alerta. Paleta #fdf6ec, #b3261e, #1d4e89; tipografia 'Courier New', Courier, monospace nos titulos e Georgia, 'Times New Roman', serif no texto; layout lateral, raio 0.4rem. Nunca paleta da consultoria, nunca molde generico: a assinatura visual nasce do objeto do dominio (Telefone tocando com selo de numero desconhecido e os numeros da exposicao comunicada). Estados completos: vazio, erro, carregando, sucesso e salvo. Alvos de toque de pelo menos 44 px, foco visivel, contraste conferido no gate visual, responsivo de 320 a 1920 px.
