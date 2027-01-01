@@ -11,8 +11,8 @@ body { margin: 0; overflow-x: clip; background: var(--fundo); color: var(--tinta
 .skip-link { position: absolute; left: -9999px; }
 .skip-link:focus { left: 1rem; top: 1rem; background: var(--superficie); padding: .6rem 1rem; z-index: 9; }
 .topo { background: linear-gradient(135deg, var(--destaque), var(--fundo)); border-bottom: .35rem solid var(--acento); }
-.topo-grade { max-width: var(--largura); margin: 0 auto; padding: var(--espaco); display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: var(--espaco); align-items: center; }
-body.layout-lateral .topo-grade { grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); }
+.topo-grade { max-width: var(--largura); margin: 0 auto; padding: var(--espaco); display: grid; grid-template-columns: minmax(16rem, 24rem) minmax(0, 1fr); gap: var(--espaco); align-items: center; }
+body.layout-lateral .topo-grade { grid-template-columns: minmax(0, 1fr) minmax(16rem, 24rem); }
 body.layout-lateral .assinatura { order: 2; }
 body.layout-faixa .topo-grade { grid-template-columns: minmax(0, 1fr); text-align: left; }
 body.layout-faixa .fatos { display: flex; flex-wrap: wrap; gap: .8rem; }
@@ -68,7 +68,7 @@ legend, .campo-texto > span { font-weight: 800; font-size: 1.08rem; margin-botto
 .toast { position: fixed; left: 50%; bottom: 1.2rem; transform: translate(-50%, 200%); background: var(--tinta); color: var(--superficie); padding: .9rem 1.3rem; border-radius: 999px; transition: transform .25s; max-width: 92vw; text-align: center; }
 .toast.visivel { transform: translate(-50%, 0); }
 :focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
-@media (max-width: 900px) {
+@media (max-width: 760px) {
   /* Especificidade: body.layout-lateral .topo-grade (0,2,1) vencia o
      .topo-grade (0,1,0) desta media query e mantinha 2 colunas no
      celular, com minmax(16rem,...) estourando 320px. */
@@ -83,8 +83,8 @@ legend, .campo-texto > span { font-weight: 800; font-size: 1.08rem; margin-botto
 @media print { .nav, .acoes, #salvos, .toast { display: none !important; } body { background: #fff; } }
 
 .assinatura { max-width: 100%; overflow-wrap: anywhere; }
-.topo-grade, .coluna { max-width: min(var(--largura), 100%); }
-.painel { max-width: 100%; min-width: 0; }
+.topo-grade, .coluna, .painel { max-width: 100vw; }
+.painel { min-width: 0; }
 @media (max-width: 760px) { .assinatura { box-shadow: none; } .topo-grade { padding: 1rem; } }
 
 /* Cores forcadas do Windows (ESP-16): estado e foco nunca so por cor. */
