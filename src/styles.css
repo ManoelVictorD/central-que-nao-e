@@ -11,10 +11,10 @@ body { margin: 0; overflow-x: clip; background: var(--fundo); color: var(--tinta
 .skip-link { position: absolute; left: -9999px; }
 .skip-link:focus { left: 1rem; top: 1rem; background: var(--superficie); padding: .6rem 1rem; z-index: 9; }
 .topo { background: linear-gradient(135deg, var(--destaque), var(--fundo)); border-bottom: .35rem solid var(--acento); }
-.topo-grade { max-width: var(--largura); margin: 0 auto; padding: var(--espaco); display: grid; grid-template-columns: minmax(16rem, 24rem) 1fr; gap: var(--espaco); align-items: center; }
-body.layout-lateral .topo-grade { grid-template-columns: 1fr minmax(16rem, 24rem); }
+.topo-grade { max-width: var(--largura); margin: 0 auto; padding: var(--espaco); display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: var(--espaco); align-items: center; }
+body.layout-lateral .topo-grade { grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); }
 body.layout-lateral .assinatura { order: 2; }
-body.layout-faixa .topo-grade { grid-template-columns: 1fr; text-align: left; }
+body.layout-faixa .topo-grade { grid-template-columns: minmax(0, 1fr); text-align: left; }
 body.layout-faixa .fatos { display: flex; flex-wrap: wrap; gap: .8rem; }
 .assinatura { background: var(--superficie); border: 2px solid var(--tinta); border-radius: var(--raio); padding: 1.2rem; box-shadow: .5rem .5rem 0 var(--acento); transform: rotate(1deg); }
 .assinatura-nome { font-family: var(--fonte-titulo); font-size: clamp(1.8rem, 5vw, 2.8rem); margin: 0 0 1rem; line-height: 1.05; }
@@ -27,7 +27,7 @@ h1 span { display: block; color: var(--destaque); }
 .sub { font-size: 1.12rem; max-width: 44rem; }
 .nav { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1rem; }
 .nav a { color: var(--tinta); background: var(--superficie); border: 2px solid var(--tinta); border-radius: 999px; padding: .55rem 1rem; text-decoration: none; font-weight: 700; min-height: 44px; display: inline-flex; align-items: center; }
-.coluna { max-width: var(--largura); margin: 0 auto; padding: var(--espaco); display: grid; gap: var(--espaco); }
+.coluna { max-width: var(--largura); margin: 0 auto; padding: var(--espaco); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--espaco); }
 .painel { background: var(--superficie); border: 2px solid var(--tinta); border-radius: var(--raio); padding: var(--espaco); }
 .titulo-secao { font-family: var(--fonte-titulo); font-size: clamp(1.5rem, 4vw, 2.2rem); margin-top: 0; }
 .trilha { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
@@ -48,7 +48,7 @@ legend, .campo-texto > span { font-weight: 800; font-size: 1.08rem; margin-botto
 .veredito-cartao { margin-top: 1.5rem; border: 3px solid var(--destaque); border-radius: var(--raio); padding: var(--espaco); background: var(--fundo); }
 .veredito-kicker { text-transform: uppercase; letter-spacing: .12em; font-weight: 800; color: var(--destaque); margin: 0; }
 .veredito-titulo { font-family: var(--fonte-titulo); font-size: clamp(1.6rem, 5vw, 2.6rem); margin: .3rem 0; }
-.metricas { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .8rem; margin: 1rem 0; }
+.metricas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(10rem, 100%), 1fr)); gap: .8rem; margin: 1rem 0; }
 .metrica { background: var(--superficie); border: 1px solid var(--suave); border-radius: var(--raio); padding: 1rem; display: grid; }
 .metrica-valor { font-size: 1.5rem; font-weight: 900; color: var(--destaque); overflow-wrap: anywhere; }
 .sinais { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
@@ -68,8 +68,13 @@ legend, .campo-texto > span { font-weight: 800; font-size: 1.08rem; margin-botto
 .toast { position: fixed; left: 50%; bottom: 1.2rem; transform: translate(-50%, 200%); background: var(--tinta); color: var(--superficie); padding: .9rem 1.3rem; border-radius: 999px; transition: transform .25s; max-width: 92vw; text-align: center; }
 .toast.visivel { transform: translate(-50%, 0); }
 :focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
-@media (max-width: 760px) {
-  .topo-grade { grid-template-columns: 1fr; }
+@media (max-width: 900px) {
+  /* Especificidade: body.layout-lateral .topo-grade (0,2,1) vencia o
+     .topo-grade (0,1,0) desta media query e mantinha 2 colunas no
+     celular, com minmax(16rem,...) estourando 320px. */
+  .topo-grade, body.layout-lateral .topo-grade, body.layout-faixa .topo-grade { grid-template-columns: minmax(0, 1fr); }
+  .topo-grade > *, .coluna > * { min-width: 0; }
+  .topo-texto, .kicker, h1, .sub { overflow-wrap: break-word; }
   body.layout-lateral .assinatura { order: 0; }
   .assinatura { transform: none; }
   .acoes > * { flex: 1 1 100%; justify-content: center; }
@@ -78,7 +83,8 @@ legend, .campo-texto > span { font-weight: 800; font-size: 1.08rem; margin-botto
 @media print { .nav, .acoes, #salvos, .toast { display: none !important; } body { background: #fff; } }
 
 .assinatura { max-width: 100%; overflow-wrap: anywhere; }
-.topo-grade, .coluna, .painel { max-width: 100vw; }
+.topo-grade, .coluna { max-width: min(var(--largura), 100%); }
+.painel { max-width: 100%; min-width: 0; }
 @media (max-width: 760px) { .assinatura { box-shadow: none; } .topo-grade { padding: 1rem; } }
 
 /* Cores forcadas do Windows (ESP-16): estado e foco nunca so por cor. */
