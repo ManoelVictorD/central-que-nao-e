@@ -80,3 +80,15 @@ legend, .campo-texto > span { font-weight: 800; font-size: 1.08rem; margin-botto
 .assinatura { max-width: 100%; overflow-wrap: anywhere; }
 .topo-grade, .coluna, .painel { max-width: 100vw; }
 @media (max-width: 760px) { .assinatura { box-shadow: none; } .topo-grade { padding: 1rem; } }
+
+/* Cores forcadas do Windows (ESP-16): estado e foco nunca so por cor. */
+@media (forced-colors: active) {
+  body { background: Canvas; color: CanvasText; }
+  .selo-topo, .veredito-selo { border: 2px solid CanvasText; color: CanvasText; background: Canvas; }
+  .botao, button { border: 2px solid ButtonText; color: ButtonText; background: ButtonFace; forced-color-adjust: none; }
+  .botao-primario { background: Highlight; color: HighlightText; border-color: Highlight; }
+  a { color: LinkText; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+  .sinal, .cartao, .secao { border: 1px solid CanvasText; box-shadow: none; }
+  .medidor-barra { background: Highlight; }
+}
